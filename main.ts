@@ -8,6 +8,6 @@ IF=(c,a,b)=>(c()?a:b)()
 L=x=>x.toLowerCase?.()??x
 c=(a,i,b,j,q=[])=>b?K.map(k=>k[0]>=a&k[0]<=b&(r=k.slice(1))>=i&r<=j&&(q[r-i]??=[]).push(v(k)))&&q:v(a+i)
 v=k=>X[k]??(F[k]?X[k]=E(F[k],F[k]=0):F[k]<1?+C:0)
-E=s=>{try{x=eval([['TRUE&','"TRUE"&'],[/"([ \d%]+|FALSE)"/g,'$1'],['<"','<1e9||"'],[/"\w+"\*/,'V*'],[/\^0(\.5)?/,'*U'],[/<>|(?<![<>])=|--|[\^%&,$]|\w\(/g,m=>'== ** /100 + != . + . ,()=> '.split` `['=^%&<>--,$'.indexOf(m)]??m+'()=>'],[/[\w".]+(?=[!=]=)|(?<=[!=]=)[\w".]+/g,'L($&)'],[/([A-P])(\d+)(:(.)(\d+))?/g,'c("$1",$2,"$4",$5)']].reduce((s,[p,t])=>s.replace(p,t),s))??+R;isFinite(x)||x.toFixed&&+D}catch(e){x=e.e?e:N}return x}
-for(d of f.readdirSync(I)){X={};F={};K=[];o='';for([,k,e,q,s]of(f.readFileSync(I+d+'/workbook.txt')+'').matchAll(/(\w+)	(=?)('?)(.*)/g))K.push(k),e?F[k]=s:X[k]=q?s:s=='TRUE'||s!='FALSE'&&(+s||s);for(k in F)o+=`${k}	${(x=v(k)).e||(x.big?'"'+x+'"':(x+'').toUpperCase())}
+E=s=>{try{x=eval([['TRUE&','"TRUE"&'],[/"([ \d%]+|FALSE)"/g,'$1'],['<"','<1e9||"'],[/"\w+"\*/,'V*'],[/\^0(\.5)?/,'*U'],[/<>|(?<![<>])=|--|[\^%&,$]|\w\(/g,m=>'== ** /100 + != . + . ,()=> '.split` `['=^%&<>--,$'.indexOf(m)]??m+'()=>'],[/[\w".]+(?=[!=]=)|(?<=[!=]=)[\w".]+/g,'L($&)'],[/([A-P])(\d+)(:(.)(\d+))?/g,'c("$1",$2,"$4",$5)']].reduce((s,[p,t])=>s.replace(p,t),s))??+R;isFinite(x)||x.big||+D}catch(e){x=e.e?e:N}return x}
+for(d of f.readdirSync(I)){X={};F={};K=[];o='';for([,k,e,q,s]of(f.readFileSync(I+d+'/workbook.txt')+'').matchAll(/(\w+)	(=?)('?)(.*)/g))K.push(k),e?F[k]=s:X[k]=q?s:s=='TRUE'||s!='FALSE'&&(+s||s);for(k in F)o+=`${k}	${(x=v(k)).e||(x.big?'"'+x+'"':T(x))}
 `;f.mkdirSync(p='/output/'+d);f.writeFileSync(p+'/values.txt',o)}
